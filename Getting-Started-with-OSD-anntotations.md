@@ -51,4 +51,4 @@ I am using BOOTSTRAP, so this creates a button that will pop open the show annot
 
 
 #Demo
-Look at [this simple page](http://www.c-ev.com/osdragon/ZoomToCoordsAndMarkup.html) which has the annotation functionality.
+Look at [this simple page](http://www.c-ev.com/osdragon/ZoomToCoordsAndMarkup.html) which has the annotation functionality or [this page](http://cancer.digitalslidearchive.emory.edu/).
