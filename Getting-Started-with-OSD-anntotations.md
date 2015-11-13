@@ -50,3 +50,5 @@ I am using BOOTSTRAP, so this creates a button that will pop open the show annot
 <div id="annotation_dialog"></div>
 
 
+#Demo
+Look at [this simple page](http://www.c-ev.com/osdragon/ZoomToCoordsAndMarkup.html) which has the annotation functionality.
