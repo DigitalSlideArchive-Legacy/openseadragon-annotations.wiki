@@ -9,10 +9,12 @@ First clear the existing annotations in the viewer
 
 Then you will have to create an array of annotation objects
 
-    annotations = {id: <AnnotationId>,
-                   type: <AnnotationType>, 
-                   color: <MarkupColor>,
-                   points: [ {x:0.25,y:0.25}, {x:0.35,y:0.35} ],  }
+    annotations = {
+                    id: <AnnotationId>,
+                    type: <AnnotationType>, 
+                    color: <MarkupColor>,
+                    points: [ {x:0.25,y:0.25}, {x:0.35,y:0.35} ],  
+                  }
 
 Then store the annotations
 
