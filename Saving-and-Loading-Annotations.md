@@ -13,9 +13,11 @@ Then you will have to create an array of annotation objects
                     id: <AnnotationId>,
                     type: <AnnotationType>, 
                     color: <MarkupColor>,
-                    points: [ {x:0.25,y:0.25}, {x:0.35,y:0.35} ],  
+                    label: <AnnotationLabel>,
+                    points: [{x: <XCoord>,y: <YCoord>}, ...]                     
                   }
 
+For a full list of fields return to the annotations.js file. Those fields are being changed.
 Then store the annotations
 
     annotationState.loadAnnotations(values)
