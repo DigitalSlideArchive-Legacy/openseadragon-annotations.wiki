@@ -8,6 +8,7 @@ First clear the existing annotations in the viewer
     annotationState.clearAnnotations()
 
 Then you will have to create an array of annotation objects
+
     annotations = {id: <AnnotationId>,
                    type: 'rect', points: [ {x:0.25,y:0.25}, {x:0.35,y:0.35} ], color:"#FF0000" }
 
