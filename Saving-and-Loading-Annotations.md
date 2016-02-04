@@ -1,4 +1,5 @@
 ## Saving Annotations:
+    annotationState.storeAnnotations()
 
 
 ## Loading Annotations:
