@@ -4,6 +4,7 @@
 
 ## Loading Annotations:
 First clear the existing annotations in the viewer:
+
     annotationState.clearAnnotations()
 
     annotationState.loadAnnotations(values)
