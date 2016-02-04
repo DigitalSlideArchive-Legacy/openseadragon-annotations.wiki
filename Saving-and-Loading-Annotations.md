@@ -1,4 +1,6 @@
 ## Saving Annotations:
+Store annotations will strip some of the annotations fields and return an array of objects ready to save to a database. The objects contains the `data` field from each of the annotation objects.
+
     annotationState.storeAnnotations()
 
 
