@@ -52,3 +52,31 @@ So we return an array, each element of the array is a dictionary, and the dictio
 
 
 TO BE DEtERMINED:  Do we also store the ImageID within EACH Object in case I ever mix/match shapes, there's defintiely use cases where I would want to extract only a single "shape" from a annotation session
+
+
+Commands of interest:
+
+Annotationstate.storeAnnotations()
+
+### This returns a list of dictionaries, each dictionary is a markup object that consists of all the necessary metadata and properties;  the only ones that are critical are   type:  Which is circle, rect, polygon, polyline ,and the list of points 
+
+Points are stored as a LIST of dictionaries of x,y [ { x: #, y: # }, {x:#, y:#} ]
+The only confusing thing here is that the X/y values are stored in OSD convention, which is basically a number scaled ot the maximum X dimension...
+
+annotationState.clearAnnotations() removes the currently loaded "stuff"
+
+finally, annotationState.loadAnnotations()  will take an array of objects as described above.  Of note, you can actually create your own annotations from scratch as long as you follow the proper formula, which is quite basic, at least to start
+
+
+So to create a rectangle that is in the upper corner of the document, you would do
+
+myrect = {  type: 'rect', points: [ {x:0.25,y:0.25}, {x:0.35,y:0.35} ], color:"#FF0000" }
+
+my_shapes_to_draw = []
+my_shapes_to_draw.push(myrect)
+
+
+## now this depends on what ur viewer is called, so
+
+annotationState.loadannotations(my_shapes_to_draw) 
+
