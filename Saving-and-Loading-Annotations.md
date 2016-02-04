@@ -21,10 +21,9 @@ Then you will have to create an array of annotation objects
                     .
                   ]
 
-For a full list of fields return to the annotations.js file. Those fields are being changed.
-Then store the annotations
+For a full list of fields return to the annotations.js file. Those fields are being changed. Now to load the annotations:
 
-    annotationState.loadAnnotations(values)
+    annotationState.loadAnnotations(annotations)
 
 Annotationstate.storeAnnotations()
 
