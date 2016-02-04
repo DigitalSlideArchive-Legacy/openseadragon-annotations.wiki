@@ -3,6 +3,7 @@
 
 
 ## Loading Annotations:
+    annotationState.loadAnnotations(values)
 
 Annotationstate.storeAnnotations()
 
