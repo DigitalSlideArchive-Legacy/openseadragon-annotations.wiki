@@ -3,9 +3,11 @@
 
 
 ## Loading Annotations:
-First clear the existing annotations in the viewer:
+First clear the existing annotations in the viewer1
 
     annotationState.clearAnnotations()
+
+Then store the annotations
 
     annotationState.loadAnnotations(values)
 
