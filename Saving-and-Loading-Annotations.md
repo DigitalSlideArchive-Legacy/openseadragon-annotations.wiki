@@ -9,13 +9,17 @@ First clear the existing annotations in the viewer
 
 Then you will have to create an array of annotation objects
 
-    annotations = {
-                    id: <AnnotationId>,
-                    type: <AnnotationType>, 
-                    color: <MarkupColor>,
-                    label: <AnnotationLabel>,
-                    points: [{x: <XCoord>,y: <YCoord>}, ...]                     
-                  }
+    annotations = [
+                    {
+                      id: <AnnotationId>,
+                      type: <AnnotationType>, 
+                      color: <MarkupColor>,
+                      label: <AnnotationLabel>,
+                      points: [{x: <XCoord>,y: <YCoord>}, ...]                     
+                    },
+                    .
+                    .
+                  ]
 
 For a full list of fields return to the annotations.js file. Those fields are being changed.
 Then store the annotations
